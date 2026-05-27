@@ -286,7 +286,7 @@ aeoscope/
 **Tarun Karnati** — IT Solutions student at Humber College  
 Built for research into the intersection of LLM capabilities and search engine optimization.
 
-[LinkedIn](https://linkedin.com/in/tarunkarnati) · [GitHub](https://github.com/tarunkarnati)
+[LinkedIn](https://linkedin.com/in/tarunkarnati) · [GitHub](https://github.com/tarunk1109)
 
 ---
 
